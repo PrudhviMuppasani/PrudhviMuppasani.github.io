@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Enterprise network platform</title><desc id="desc">Connected network devices and a central API service</desc>
+  <rect width="640" height="420" rx="28" fill="#eef6ff"/>
+  <g stroke="#1676c5" stroke-width="8" fill="none"><path d="M320 190 150 105M320 190l170-85M320 190 150 315M320 190l170 125"/></g>
+  <rect x="235" y="130" width="170" height="120" rx="20" fill="#1676c5"/><text x="320" y="183" text-anchor="middle" fill="white" font-family="Arial" font-size="25" font-weight="700">SPRING BOOT</text><text x="320" y="216" text-anchor="middle" fill="white" font-family="Arial" font-size="20">API SERVICES</text>
+  <g fill="#1f2937"><rect x="90" y="60" width="120" height="78" rx="14"/><rect x="430" y="60" width="120" height="78" rx="14"/><rect x="90" y="278" width="120" height="78" rx="14"/><rect x="430" y="278" width="120" height="78" rx="14"/></g>
+  <g fill="white" font-family="Arial" font-size="18" text-anchor="middle"><text x="150" y="106">DEVICE</text><text x="490" y="106">MONITOR</text><text x="150" y="324">MYSQL</text><text x="490" y="324">AWS</text></g>
+</svg>

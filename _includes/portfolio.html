@@ -1,0 +1,8 @@
+<main class="container">
+    <section class="project-1 my-2">
+        <div class="row">
+        {% assign backend= site.portfolio | where: "type", "backend" | sort: "order" %}
+        {% include project_card.html section_title="Backend Engineering Case Studies" projects=backend %}
+    </div>
+  </section>
+</main>

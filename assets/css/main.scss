@@ -1,0 +1,57 @@
+---
+---
+
+@import "type-on-strap";
+
+.home-intro {
+  max-width: 1080px;
+  margin: 3.5rem auto 2rem;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.home-profile-photo {
+  width: 280px;
+  height: 340px;
+  object-fit: cover;
+  object-position: 50% 24%;
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, .28);
+}
+
+.home-eyebrow { color: #68b7ff; font-weight: 700; letter-spacing: .12em; font-size: .85rem; }
+.home-intro-copy h2 { margin: .4rem 0 1rem; font-size: 2.35rem; line-height: 1.15; }
+.home-intro-copy > p { font-size: 1.08rem; line-height: 1.75; }
+.home-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.home-button { padding: .7rem 1.1rem; border: 1px solid #68b7ff; border-radius: 6px; text-decoration: none; }
+.home-button-primary { background: #1676c5; color: #fff !important; }
+
+.home-highlights {
+  max-width: 1080px;
+  margin: 2rem auto 4rem;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.home-highlights article { padding: 1.25rem; border: 1px solid rgba(128,128,128,.3); border-radius: 10px; }
+.home-highlights strong, .home-highlights span { display: block; }
+.home-highlights strong { margin-bottom: .45rem; font-size: 1.1rem; }
+.home-highlights span { opacity: .82; line-height: 1.5; }
+
+.about-profile-photo { width: 250px; height: 250px; object-fit: cover; object-position: 50% 22%; border-radius: 50%; }
+.experience-role { margin-bottom: 1.6rem; }
+.experience-role h5 { margin-bottom: .2rem; }
+.experience-meta { opacity: .75; margin-bottom: .55rem; }
+.tech-badges { display: flex; flex-wrap: wrap; gap: .45rem; margin: .8rem 0 1.2rem; }
+.tech-badge { display: inline-block; padding: .3rem .6rem; border-radius: 999px; background: rgba(22,118,197,.13); color: #68b7ff; font-size: .86rem; font-weight: 600; }
+
+@media (max-width: 760px) {
+  .home-intro { grid-template-columns: 1fr; gap: 1.5rem; }
+  .home-profile-photo { width: 100%; max-width: 340px; height: 360px; margin: 0 auto; }
+  .home-intro-copy h2 { font-size: 1.9rem; }
+  .home-highlights { grid-template-columns: 1fr; }
+}

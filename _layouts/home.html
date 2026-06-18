@@ -1,0 +1,32 @@
+---
+layout: default
+---
+
+<div class="home">
+
+    <div id="main" class="call-out"
+         style="background-image: url('{{ site.header_feature_image | relative_url }}')">
+        <h1> {{ site.header_text | default: "Change <code>header_text</code> in <code>_config.yml</code>"}} </h1>
+    </div>
+
+    <section class="home-intro">
+        <img src="{{ '/assets/img/prudhvi-profile.jpeg' | relative_url }}" alt="Prudhvi Muppasani" class="home-profile-photo">
+        <div class="home-intro-copy">
+            <p class="home-eyebrow">BACKEND ENGINEER · JAVA · SPRING BOOT</p>
+            <h2>Building reliable APIs and services for real-world systems.</h2>
+            <p>I design, develop, and improve scalable Java backend applications across networking, financial services, and education domains. My work spans microservices, API integration, database optimization, cloud deployment, testing, and secure authentication.</p>
+            <div class="home-actions">
+                <a class="home-button home-button-primary" href="{{ '/portfolio/' | relative_url }}">View Projects</a>
+                <a class="home-button" href="{{ '/about/' | relative_url }}">About Me</a>
+                <a class="home-button" href="mailto:prudhvimuppasani@gmail.com">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-highlights">
+        <article><strong>Java & Spring</strong><span>Spring Boot, MVC, Security, Batch, Hibernate</span></article>
+        <article><strong>APIs & Data</strong><span>REST, OpenAPI, MySQL, PostgreSQL, MongoDB</span></article>
+        <article><strong>Cloud & Delivery</strong><span>AWS, Docker, Kubernetes, Jenkins, CI/CD</span></article>
+    </section>
+
+</div>
