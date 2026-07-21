@@ -1,16 +1,16 @@
 ---
 type: "backend"
 order: 1
-title: "Enterprise Network Provisioning Platform"
-description: "Spring Boot services that unified device configuration data from four MySQL tables and exposed real-time provisioning status for more than 200 enterprise devices. Automated monitoring and cleanup workflows reduced manual status checks by 5+ hours per week, improved lookup speed by 30%, and cut stale-record buildup by 35%."
-impact: "30% faster lookups · 200+ devices monitored · 5+ hours saved weekly"
-img: /assets/img/portfolio/network-platform.svg
+title: "Banking Transaction Reconciliation Platform"
+description: "Full-stack reconciliation platform that consolidated transaction data from four REST API sources into a unified React application for 1,100+ financial institutions. API analysis and JSON-schema recommendations reduced pipeline errors by 46%, while an AWS Lambda S3-to-PostgreSQL pipeline with Apache Ignite caching eliminated 6+ hours of weekly manual ingestion work."
+impact: "35% faster reviews · 46% fewer pipeline errors · 6+ hours saved weekly"
+img: /assets/img/portfolio/financial-services.svg
 tech_stack:
-  - "Java 17"
+  - "React.js"
+  - "Node.js / Express"
   - "Spring Boot"
-  - "Spring Batch"
-  - "MySQL"
-  - "AWS"
-  - "Docker"
-  - "OAuth2 / JWT"
+  - "PostgreSQL"
+  - "AWS Lambda / ECS"
+  - "Apache Ignite"
+  - "REST APIs"
 ---
